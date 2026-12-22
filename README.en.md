@@ -6,7 +6,7 @@
 
 **Automatic profanity bleeping in videos — locally, with no video uploads.**
 
-[Русский](README.md) | [Українська](README.uk.md) | [English](README.en.md)
+[Українська](README.md) | [Русский](README.ru.md) | [English](README.en.md)
 
 ---
 
@@ -14,9 +14,9 @@
 
 📦 **[Latest version — Releases](https://github.com/autobleep-pro/AutoBleep/releases/latest)**
 
-Each release contains a single file — the installer `AutoBleep_Setup_2.2.0.exe` (about 350 MB). Nothing else needs to be downloaded: the speech recognition model, FFmpeg, dictionaries and all libraries are already included.
+Each release contains a single file — the installer `AutoBleep_Setup_2.3.0.exe` (about 350 MB). Nothing else needs to be downloaded: the speech recognition model, FFmpeg, dictionaries and all libraries are already included.
 
-> Every release description includes the SHA-256 checksum and a VirusTotal report link for the installer.
+> The release description includes the installer's SHA-256 checksum so you can verify the download is complete and unchanged.
 
 ---
 
@@ -28,15 +28,46 @@ The program works with Russian and Ukrainian speech, as well as surzhyk. The int
 
 ### Features
 
-- **Simple window**: choose a video, choose where to save it, press Start.
+- **Simple window**: choose a video, choose where to save it, press "Start processing".
 - **Two bleep modes**: "Beep" or "Custom sound" (MP3 / WAV / OGG).
 - **Video language**: "Auto", "Русский", "Українська".
 - **Dictionaries**: "Basic (profanity)" and "Extended (profanity)" — common and rare forms, surzhyk and coarse words.
 - **Your own words**: add a word to the blocked list (with an "all word forms" checkbox) or to the whitelist. Words are stored in the `dict` folder and applied on the next run.
 - **"Recognized words"**: a notebook listing every word from the last video with timestamps; you can see what the program heard and what was bleeped.
-- **Live progress**: time estimate, cancellation, live log, "Open folder" and "Open log" buttons.
+- **Live progress**: time estimate, cancellation, live log and an "Open folder" button. The log file path is shown in the About window.
 - **Three interface languages**: Russian, Ukrainian, English (`RU | UA | EN` switch in the window header).
+- **Update check**: a "Check for updates" button in the About window — it contacts GitHub only when clicked; if a new version is available, an "Open download page" button appears.
 - **Works offline**: no internet connection is needed for recognition or processing.
+
+---
+
+## Screenshots
+
+<p align="center">
+  <img src="assets/screenshots/main.png" alt="AutoBleep main window" width="720"><br>
+  <em>Main window: processing a video</em>
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/main_done_masked.png" alt="Done: processing log" width="360">
+  <img src="assets/screenshots/dictionary_masked.png" alt="Dictionary" width="360"><br>
+  <em>Processing log and dictionary</em>
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/recognized_words_masked.png" alt="Recognized words" width="360">
+  <img src="assets/screenshots/license.png" alt="License" width="360"><br>
+  <em>Recognized words and license window</em>
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/about.png" alt="About" width="340"><br>
+  <em>About window</em>
+</p>
+
+<p align="center">
+  <em>Profanity in the screenshots is masked.</em>
+</p>
 
 ---
 
@@ -51,7 +82,7 @@ The program works with Russian and Ukrainian speech, as well as surzhyk. The int
 
 ## Installation
 
-1. Open [Releases](https://github.com/autobleep-pro/AutoBleep/releases/latest) and download `AutoBleep_Setup_2.2.0.exe`.
+1. Open [Releases](https://github.com/autobleep-pro/AutoBleep/releases/latest) and download `AutoBleep_Setup_2.3.0.exe`.
 2. Run the installer. Administrator rights are not required: the program is installed for the current user only.
 3. Optionally choose the installation folder (default: `%LOCALAPPDATA%\Programs\AutoBleep`). Short paths such as `C:\AutoBleep` or `J:\AutoBleep` also work.
 4. A Start menu shortcut is created automatically. A desktop shortcut is optional.
@@ -68,8 +99,8 @@ To run it:
 
 This is the standard Windows warning for software without an expensive certificate. You can verify the file yourself:
 
-- compare the **SHA-256** of the downloaded installer with the checksum in the release description (in PowerShell: `Get-FileHash .\AutoBleep_Setup_2.2.0.exe -Algorithm SHA256`);
-- open the **VirusTotal** report link from the release description and check that no antivirus flags the file.
+- compare the **SHA-256** of the downloaded installer with the checksum in the release description (in PowerShell: `Get-FileHash .\AutoBleep_Setup_2.3.0.exe -Algorithm SHA256`);
+- optionally upload the installer to [VirusTotal](https://www.virustotal.com/gui/home/upload) and check it with antivirus engines.
 
 ---
 
@@ -97,7 +128,7 @@ Activation does not require an internet connection. Do not share your key with a
 - The program creates no accounts, collects no telemetry and requires no registration.
 - Settings, logs and license data are stored in `%LOCALAPPDATA%\AutoBleep`.
 - Your custom dictionaries are stored in the `dict` folder next to the installed program.
-- The internet is only needed to download the installer, receive a key by email and (in versions with update checks) to request information about a new version from GitHub.
+- The internet is only needed to download the installer, receive a key by email and check for updates (GitHub is contacted only when you click "Check for updates" in the About window).
 
 ---
 
