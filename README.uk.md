@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icon.png" alt="AutoBleep" width="128">
+</p>
+
 # AutoBleep
 
 **Автоматичне запикування лайки у відео — локально, без завантаження відео в інтернет.**

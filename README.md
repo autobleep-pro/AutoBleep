@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icon.png" alt="AutoBleep" width="128">
+</p>
+
 # AutoBleep
 
 **Автоматическое запикивание мата в видео — локально, без загрузки видео в интернет.**

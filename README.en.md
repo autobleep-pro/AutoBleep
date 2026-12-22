@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icon.png" alt="AutoBleep" width="128">
+</p>
+
 # AutoBleep
 
 **Automatic profanity bleeping in videos — locally, with no video uploads.**
