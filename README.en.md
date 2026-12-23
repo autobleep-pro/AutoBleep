@@ -14,7 +14,7 @@
 
 📦 **[Latest version — Releases](https://github.com/autobleep-pro/AutoBleep/releases/latest)**
 
-Each release contains a single file — the installer `AutoBleep_Setup_2.3.0.exe` (about 350 MB). Nothing else needs to be downloaded: the speech recognition model, FFmpeg, dictionaries and all libraries are already included.
+Each release contains a single file — the installer `AutoBleep_Setup_2.4.0.exe` (about 350 MB). Nothing else needs to be downloaded: the speech recognition model, FFmpeg, dictionaries and all libraries are already included.
 
 > The release description includes the installer's SHA-256 checksum so you can verify the download is complete and unchanged.
 
@@ -82,7 +82,7 @@ The program works with Russian and Ukrainian speech, as well as surzhyk. The int
 
 ## Installation
 
-1. Open [Releases](https://github.com/autobleep-pro/AutoBleep/releases/latest) and download `AutoBleep_Setup_2.3.0.exe`.
+1. Open [Releases](https://github.com/autobleep-pro/AutoBleep/releases/latest) and download `AutoBleep_Setup_2.4.0.exe`.
 2. Run the installer. Administrator rights are not required: the program is installed for the current user only.
 3. Optionally choose the installation folder (default: `%LOCALAPPDATA%\Programs\AutoBleep`). Short paths such as `C:\AutoBleep` or `J:\AutoBleep` also work.
 4. A Start menu shortcut is created automatically. A desktop shortcut is optional.
@@ -99,15 +99,18 @@ To run it:
 
 This is the standard Windows warning for software without an expensive certificate. You can verify the file yourself:
 
-- compare the **SHA-256** of the downloaded installer with the checksum in the release description (in PowerShell: `Get-FileHash .\AutoBleep_Setup_2.3.0.exe -Algorithm SHA256`);
+- compare the **SHA-256** of the downloaded installer with the checksum in the release description (in PowerShell: `Get-FileHash .\AutoBleep_Setup_2.4.0.exe -Algorithm SHA256`);
 - optionally upload the installer to [VirusTotal](https://www.virustotal.com/gui/home/upload) and check it with antivirus engines.
 
 ---
 
 ## Trial and activation
 
-- The first **7 days** after the first launch are free and require no key.
-- When the trial ends, the "License" window opens automatically and processing is blocked until a key is entered.
+- The first **7 days** after the first launch are a free trial period.
+- During the trial, up to **30 minutes of video per day** can be processed for free. The limit counts the duration of the videos, not how long the program runs.
+- The limit resets every day. If a video does not fit into what is left for today, the program warns before starting and offers to activate a key.
+- An activation key removes all limits: full access to video processing with no daily caps, around the clock (licenses are available for a month or another term).
+- When the 7-day trial ends, the "License" window opens automatically and processing is blocked until a key is entered.
 - An activation key is **bound to a device ID** and works offline.
 
 How to get a key:
@@ -134,7 +137,7 @@ Activation does not require an internet connection. Do not share your key with a
 
 ## License
 
-The program is distributed under a proprietary license. The trial period is 7 days; further use requires an activation key. See [LICENSE.md](LICENSE.md) for the terms of use.
+The program is distributed under a proprietary license. The trial period is 7 days, with up to 30 minutes of video per day; full access without limits requires an activation key. See [LICENSE.md](LICENSE.md) for the terms of use.
 
 Copying, distributing, reselling, modifying or bypassing the program's protection without the copyright holder's permission is prohibited.
 
